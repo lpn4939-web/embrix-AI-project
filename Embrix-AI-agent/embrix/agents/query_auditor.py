@@ -8,16 +8,14 @@ against the live database. Includes a self-correction retry loop and failure log
 from __future__ import annotations
 
 import json
-import logging
 import os
 import re
+from collections.abc import Callable
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
-from typing import Callable, Optional
+from datetime import UTC, datetime
 
 from sqlalchemy import text
 from sqlalchemy.engine import Engine
-
 
 _LOG_FILE = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
@@ -28,8 +26,8 @@ _LOG_FILE = os.path.join(
 @dataclass
 class ValidationResult:
     valid: bool
-    error: Optional[str] = None
-    explain_plan: Optional[str] = None
+    error: str | None = None
+    explain_plan: str | None = None
 
 
 @dataclass
@@ -47,7 +45,7 @@ def log_validation_failure(question: str, sql: str, error_msg: str) -> None:
     tables = list(set(re.findall(r'\b([a-zA-Z0-9_]+\.[a-zA-Z0-9_]+)\b', sql)))
 
     entry = {
-        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "timestamp": datetime.now(UTC).isoformat(),
         "question": question,
         "attempted_sql": sql,
         "error_msg": error_msg,
@@ -101,7 +99,7 @@ def validate_query(sql: str, engine: Engine) -> ValidationResult:
 def execute_and_validate_with_retry(
     question: str,
     engine: Engine,
-    generate_sql_fn: Callable[[str, Optional[str]], str],
+    generate_sql_fn: Callable[[str, str | None], str],
     max_retries: int = 2,
 ) -> dict:
     """

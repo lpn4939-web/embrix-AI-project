@@ -16,17 +16,15 @@ Supports 3 Trigger Modes (per schema_drift_workflow.md):
 from __future__ import annotations
 
 import json
-import logging
 import os
 import time
-from datetime import datetime, timezone
-from typing import Dict, List, Optional, Any
+from datetime import datetime
+from typing import Any
 
-from embrix.schema_store.introspect import introspect_schema, _get_engine
-from embrix.schema_store.models import SchemaSnapshot, TableMetadata
-from embrix.schema_store.store import SchemaStore
+from embrix.schema_store.introspect import _get_engine, introspect_schema
+from embrix.schema_store.models import SchemaSnapshot
 from embrix.schema_store.retrieval import SchemaRetriever
-
+from embrix.schema_store.store import SchemaStore
 
 _LOG_FILE = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
@@ -34,7 +32,7 @@ _LOG_FILE = os.path.join(
 )
 
 
-def diff_snapshots(old_snap: SchemaSnapshot, new_snap: SchemaSnapshot) -> Dict[str, Any]:
+def diff_snapshots(old_snap: SchemaSnapshot, new_snap: SchemaSnapshot) -> dict[str, Any]:
     """
     Diff two SchemaSnapshots and return detailed list of changes.
     """
@@ -85,10 +83,10 @@ def diff_snapshots(old_snap: SchemaSnapshot, new_snap: SchemaSnapshot) -> Dict[s
 
 
 def check_drift(
-    store: Optional[SchemaStore] = None,
+    store: SchemaStore | None = None,
     engine=None,
-    target_schemas: Optional[List[str]] = None,
-) -> Dict[str, Any]:
+    target_schemas: list[str] | None = None,
+) -> dict[str, Any]:
     """
     Introspect live DB, compare version hash with stored snapshot, and sync if drift is detected.
     """
@@ -146,7 +144,7 @@ def check_drift(
 
 # ── Reactive Trigger (Validation Failure Counter) ──────────────────
 
-_failure_history: List[dict] = []
+_failure_history: list[dict] = []
 
 
 def check_reactive_drift_trigger(
@@ -163,7 +161,7 @@ def check_reactive_drift_trigger(
     recent_failures = 0
 
     try:
-        with open(_LOG_FILE, "r", encoding="utf-8") as f:
+        with open(_LOG_FILE, encoding="utf-8") as f:
             for line in f:
                 if not line.strip():
                     continue

@@ -1,113 +1,97 @@
-# Embrix AI Agent (SQL Agent & RAG Core)
+# Embrix AI Agent
 
-The **Embrix-AI-agent** directory contains the core engine for schema introspection, metadata storage, targeted vector retrieval (RAG), execution-based SQL validation (Query Auditor), and automated schema drift synchronization between **Antigravity / VSCode / Codex** and the **Embrix** PostgreSQL database.
+Embrix is a modular, schema-aware retrieval and NL-to-SQL service. It retrieves a
+small relevant part of a PostgreSQL schema, generates read-only SQL, validates the
+query with `EXPLAIN`, optionally executes it, and returns a transport-neutral result.
 
----
+The core workflow does not import Ollama, ChromaDB, FastAPI, or PostgreSQL-specific
+code. Those integrations are adapters selected in `embrix/bootstrap.py`.
 
-## Cleaned Folder Structure
+## Five-minute setup
 
-```
-Embrix-AI-agent/
-├── embrix/                         # Python package for schema store, agents & RAG
-│   ├── cli.py                      # Unified 1-shot CLI query engine & token estimator
-│   ├── agents/
-│   │   └── query_auditor.py        # EXPLAIN dry-run auditor & self-correction retry loop
-│   └── schema_store/
-│       ├── models.py               # TableMetadata and SchemaSnapshot datatypes
-│       ├── introspect.py           # Live DB catalog inspector
-│       ├── store.py                # SchemaSnapshot persistence & accessors
-│       ├── retrieval.py            # ChromaDB vector index & 1-hop FK expansion RAG
-│       └── drift_sync.py           # Schema drift detector & auto-resync engine
-├── scripts/                        # Schema enrichment utilities
-│   ├── enrich_schema_descriptions.py  # LLM-based column/table description generator
-│   └── fast_enrich_all.py             # Heuristic snapshot description generator
-├── chroma_db/                      # ChromaDB persistent vector database directory
-├── schema_snapshot.json            # Persisted JSON schema metadata store (1013 tables)
-├── nl2sql_validation_plan.md       # Implementation blueprint for Schema Store & Auditor
-├── schema_drift_workflow.md        # 3-trigger schema drift synchronization spec
-├── .env & .env.template            # Environment variables configuration
-└── README.md                       # Setup and running instructions for Embrix AI Agent
-```
-
----
-
-## Model & Execution Prerequisites
-
-Depending on how you intend to run queries, review the prerequisites below:
-
-### 🤖 1. For AI Chat Mode (VS Code, Antigravity, Codex)
-- **Zero Local Model Setup Required!**
-- The AI Assistant automatically uses its built-in cloud LLM (Gemini 3.6 Flash / Pro) in-memory to inspect `schema_snapshot.json`, generate SQL queries, and audit execution without requiring local Ollama setup or writing temporary `.py` files.
-
-### 💻 2. For Local Terminal CLI Mode (`python -m embrix.cli`)
-- Requires [Ollama](https://ollama.com/) running locally with **`qwen3.5`** (for SQL generation) and **`nomic-embed-text`** (for ChromaDB vector embeddings):
-  ```bash
-  ollama pull qwen3.5
-  ollama pull nomic-embed-text
-  ```
-
----
-
-## Post-Clone Setup
-
-### Step 1: Create & Activate Virtual Environment
-Before installing dependencies, **create and activate a Python virtual environment**:
+Python 3.11 or newer, PostgreSQL, and Ollama are required for the default provider
+configuration.
 
 ```bash
-# Create virtual environment
 python -m venv venv
+source venv/bin/activate                 # macOS/Linux
+# source venv/Scripts/activate           # Git Bash on Windows
+pip install -e ".[all,dev]"
+cp .env.template .env
 
-# Activate virtual environment
-# On Git Bash:
-source venv/Scripts/activate
+ollama pull qwen3.5
+ollama pull nomic-embed-text
 
-# On PowerShell:
-.\venv\Scripts\Activate.ps1
+embrix doctor
+embrix schema sync
+embrix ask "What are the unpaid invoices by country?"
 ```
 
-### Step 2: Install Dependencies
+Existing `schema_snapshot.json` and `chroma_db/` data remain supported. A fresh
+environment can recreate both with `embrix schema sync` followed, when needed, by
+`embrix schema index`.
+
+## HTTP API
+
 ```bash
-pip install sqlalchemy psycopg2-binary chromadb pydantic python-dotenv pandas tabulate
+embrix serve --host 127.0.0.1 --port 8000
 ```
 
-### Step 3: One-Time Initialization Task
-Run the initialization task once after creating and activating the virtual environment:
+Interactive documentation is available at `http://127.0.0.1:8000/docs`.
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `GET` | `/v1/health` | Process liveness |
+| `GET` | `/v1/ready` | Dependency readiness |
+| `GET` | `/v1/schema` | Snapshot version and table count |
+| `POST` | `/v1/schema/sync` | Introspect, diff, persist, and incrementally reindex |
+| `POST` | `/v1/schema/index` | Rebuild the vector index |
+| `POST` | `/v1/retrieval` | Retrieve relevant schema tables |
+| `POST` | `/v1/query/generate` | Retrieve schema and generate SQL |
+| `POST` | `/v1/query/validate` | Apply the read-only gate and PostgreSQL `EXPLAIN` |
+| `POST` | `/v1/query/ask` | Run retrieval, generation, retries, and optional execution |
+
+Example:
+
 ```bash
-python -m embrix.cli --init
+curl -X POST http://127.0.0.1:8000/v1/query/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question":"Total orders by customer","execute":false}'
 ```
 
----
+## Architecture
 
-## Schema Drift & Synchronization (`schema_drift_workflow.md`)
-
-### When to Use Schema Drift Sync:
-When the live PostgreSQL database schema changes (e.g., new tables added, columns modified, data types altered), `schema_snapshot.json` and ChromaDB embeddings must be resynced so queries don't generate outdated SQL.
-
-### How to Use Schema Drift Sync:
-
-#### 1. Manual On-Demand Resync (Terminal)
-Run the drift detector directly to compare `schema_snapshot.json` with PostgreSQL catalog:
-```bash
-python -m embrix.schema_store.drift_sync
+```text
+CLI / FastAPI
+     │
+     ▼
+NL2SQLService ──► SchemaRetrievalService ──► Embedder + VectorIndex
+     │                         │
+     │                         └────────────► SchemaRepository
+     ├──────────► SQLGenerator
+     └──────────► Database (validate + execute)
 ```
 
-#### 2. Automated Server Triggers (Reference: `schema_drift_workflow.md`)
-Refer to **[`schema_drift_workflow.md`](file:///C:/Users/nguye/Documents/antigravity/keen-einstein/Embrix-AI-agent/schema_drift_workflow.md)** for integrating automatic drift checking in long-running services:
-- **Startup Trigger**: Checks schema drift once at server launch before serving user requests.
-- **Scheduled Trigger**: Runs periodically (e.g., hourly via `APScheduler`) during background operation.
-- **Reactive Trigger**: Fires automatically if `QueryAuditor` detects 2+ `EXPLAIN` query failures on the same table within 5 minutes.
+- `embrix/domain`: pure schema and result types.
+- `embrix/ports`: small provider interfaces.
+- `embrix/services`: provider-independent application behavior.
+- `embrix/adapters`: PostgreSQL, JSON, Ollama, and Chroma implementations.
+- `embrix/api` and `embrix/cli.py`: thin transports.
+- `embrix/bootstrap.py`: provider selection and dependency wiring.
 
----
+See [architecture](docs/architecture.md), [configuration](docs/configuration.md),
+[development](docs/development.md), and
+[schema drift operations](docs/operations/schema-drift.md).
 
-## Asking Database Questions
+## Safety defaults
 
-Once initialized, ask any natural language question via terminal:
-```bash
-python -m embrix.cli "What are the unpaid invoices by country?"
-```
+- Only one `SELECT` or read-only `WITH` statement is accepted.
+- Every query is validated using PostgreSQL `EXPLAIN` before execution.
+- Execution results are capped by `EMBRIX_QUERY_MAX_ROWS`.
+- Database statement time is capped.
+- Schema introspection does not count or sample table rows by default.
+- Validation failures are recorded as JSON Lines without query results.
 
-Or ask the AI Assistant directly in chat without granting file creation permissions:
-The assistant will immediately respond with:
-- 💻 **Generated SQL Query**
-- 📊 **Query Execution Results Table**
-- 🔢 **Token Usage & Cost Calculation**
+The lexical read-only gate is intentionally conservative, but it is not a database
+permission boundary. Production deployments should also use a PostgreSQL role with
+read-only privileges.

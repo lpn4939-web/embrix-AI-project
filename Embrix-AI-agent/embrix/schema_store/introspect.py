@@ -11,8 +11,7 @@ from __future__ import annotations
 
 import hashlib
 import os
-from datetime import datetime, timezone
-from typing import Optional
+from datetime import UTC, datetime
 
 from sqlalchemy import create_engine, text
 from sqlalchemy.engine import Engine
@@ -51,7 +50,7 @@ def _get_engine(
 
 def introspect_schema(
     engine: Engine,
-    target_schemas: Optional[list[str]] = None,
+    target_schemas: list[str] | None = None,
     sample_row_limit: int = 3,
 ) -> SchemaSnapshot:
     """
@@ -222,12 +221,13 @@ def introspect_schema(
     return SchemaSnapshot(
         tables=tables,
         version_hash=version_hash,
-        last_synced_at=datetime.now(timezone.utc).isoformat(),
+        last_synced_at=datetime.now(UTC).isoformat(),
     )
 
 
 if __name__ == "__main__":
-    import os, sys
+    import os
+    import sys
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     
     engine = _get_engine()

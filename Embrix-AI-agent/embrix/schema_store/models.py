@@ -8,9 +8,8 @@ SchemaSnapshot — the full DB snapshot keyed by schema.table, with versioning.
 """
 
 from __future__ import annotations
+
 from dataclasses import dataclass, field
-from typing import Optional
-from datetime import datetime
 
 
 @dataclass
@@ -79,7 +78,7 @@ class TableMetadata:
         }
 
     @classmethod
-    def from_dict(cls, d: dict) -> "TableMetadata":
+    def from_dict(cls, d: dict) -> TableMetadata:
         return cls(
             schema_name=d["schema_name"],
             table_name=d["table_name"],
@@ -116,7 +115,7 @@ class SchemaSnapshot:
     """
     tables: dict[str, TableMetadata] = field(default_factory=dict)
     version_hash: str = ""
-    last_synced_at: Optional[str] = None  # ISO-8601 timestamp string
+    last_synced_at: str | None = None  # ISO-8601 timestamp string
 
     # ── Serialization helpers ──────────────────────────────────
 
@@ -128,7 +127,7 @@ class SchemaSnapshot:
         }
 
     @classmethod
-    def from_dict(cls, d: dict) -> "SchemaSnapshot":
+    def from_dict(cls, d: dict) -> SchemaSnapshot:
         tables = {
             k: TableMetadata.from_dict(v)
             for k, v in d.get("tables", {}).items()

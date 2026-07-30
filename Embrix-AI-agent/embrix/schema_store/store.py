@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import json
 import os
-from typing import Optional
 
 from embrix.schema_store.models import SchemaSnapshot, TableMetadata
 
@@ -28,7 +27,7 @@ class SchemaStore:
 
     def __init__(self, snapshot_path: str = _DEFAULT_PATH):
         self._path = snapshot_path
-        self._snapshot: Optional[SchemaSnapshot] = None
+        self._snapshot: SchemaSnapshot | None = None
 
     # ── Load / Save ───────────────────────────────────────────
 
@@ -39,7 +38,7 @@ class SchemaStore:
                 f"Schema snapshot not found at {self._path}. "
                 "Run introspection first."
             )
-        with open(self._path, "r", encoding="utf-8") as f:
+        with open(self._path, encoding="utf-8") as f:
             data = json.load(f)
         self._snapshot = SchemaSnapshot.from_dict(data)
         print(
@@ -70,7 +69,7 @@ class SchemaStore:
             self.load()
         return self._snapshot  # type: ignore[return-value]
 
-    def get_table(self, qualified_name: str) -> Optional[TableMetadata]:
+    def get_table(self, qualified_name: str) -> TableMetadata | None:
         """Get a single table by qualified name (e.g. 'core_usage.service_usage_readings')."""
         return self.snapshot.tables.get(qualified_name)
 
@@ -93,7 +92,7 @@ class SchemaStore:
         """Return a sorted list of all unique schema names in the snapshot."""
         return sorted({t.schema_name for t in self.snapshot.tables.values()})
 
-    def get_table_names(self, schema_name: Optional[str] = None) -> list[str]:
+    def get_table_names(self, schema_name: str | None = None) -> list[str]:
         """Return all qualified table names, optionally filtered by schema."""
         if schema_name:
             return sorted(

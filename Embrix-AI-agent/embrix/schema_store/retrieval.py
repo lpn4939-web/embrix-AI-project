@@ -11,11 +11,9 @@ import json
 import os
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from typing import Optional, List
 
-from embrix.schema_store.models import TableMetadata, SchemaSnapshot
+from embrix.schema_store.models import TableMetadata
 from embrix.schema_store.store import SchemaStore
-
 
 _CHROMA_DIR = os.path.join(
     os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
@@ -23,7 +21,7 @@ _CHROMA_DIR = os.path.join(
 )
 
 
-def get_ollama_embedding(text_input: str, model: str = "nomic-embed-text", base_url: str = "http://localhost:11434") -> List[float]:
+def get_ollama_embedding(text_input: str, model: str = "nomic-embed-text", base_url: str = "http://localhost:11434") -> list[float]:
     """Fetch vector embedding from Ollama API."""
     payload = json.dumps({"model": model, "prompt": text_input}).encode("utf-8")
     req = urllib.request.Request(
@@ -56,7 +54,7 @@ def format_table_document(table: TableMetadata) -> str:
 class SchemaRetriever:
     """Vector index and targeted retrieval for schema metadata."""
 
-    def __init__(self, store: Optional[SchemaStore] = None, embedding_model: str = "nomic-embed-text"):
+    def __init__(self, store: SchemaStore | None = None, embedding_model: str = "nomic-embed-text"):
         self.store = store or SchemaStore()
         self.store.load()
         self.embedding_model = embedding_model
@@ -127,7 +125,7 @@ class SchemaRetriever:
 
     def retrieve_relevant_tables(
         self, nl_query: str, top_k: int = 5, expand_fk: bool = True
-    ) -> List[TableMetadata]:
+    ) -> list[TableMetadata]:
         """
         Retrieve relevant tables for a natural language query using vector search
         plus 1-hop foreign key expansion.
