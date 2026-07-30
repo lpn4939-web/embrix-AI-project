@@ -22,3 +22,27 @@ def test_schema_sync_preserves_descriptions_and_updates_index():
     assert result.modified_tables == ["sales.orders"]
     assert repository.snapshot.tables["sales.orders"].description == "Customer orders"
 
+
+def test_scoped_sync_preserves_tables_from_other_schemas():
+    old = sample_snapshot()
+    old.tables["billing.invoices"] = old.tables["sales.orders"].__class__(
+        schema_name="billing",
+        table_name="invoices",
+        description="Invoices",
+    )
+    live = sample_snapshot()
+    live.tables = {
+        name: table
+        for name, table in live.tables.items()
+        if table.schema_name == "sales"
+    }
+    live.version_hash = "sales-only"
+    repository = FakeRepository(old)
+    retrieval = SchemaRetrievalService(repository, FakeEmbedder(), MemoryVectorIndex())
+    retrieval.sync_index(force=True)
+    service = SchemaSyncService(FakeDatabase(live), repository, retrieval)
+
+    result = service.sync(target_schemas=["sales"])
+
+    assert not result.removed_tables
+    assert "billing.invoices" in repository.snapshot.tables

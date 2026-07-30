@@ -45,6 +45,7 @@ class SchemaRetrievalService:
         changed_ids: set[str] | None = None,
         removed_ids: set[str] | None = None,
         force: bool = False,
+        embedding_batch_size: int = 32,
     ) -> dict[str, int]:
         snapshot = snapshot or self.repository.load()
         existing_ids = self.index.ids()
@@ -62,7 +63,11 @@ class SchemaRetrievalService:
 
         ordered_ids = sorted(table_ids)
         texts = [format_table_document(snapshot.tables[table_id]) for table_id in ordered_ids]
-        vectors = self.embedder.embed(texts)
+        vectors: list[list[float]] = []
+        for start in range(0, len(texts), embedding_batch_size):
+            vectors.extend(
+                self.embedder.embed(texts[start : start + embedding_batch_size])
+            )
         if len(vectors) != len(texts):
             raise RuntimeError("Embedding provider returned an unexpected number of vectors")
         self.index.upsert(
@@ -121,4 +126,3 @@ class SchemaRetrievalService:
             ):
                 neighbors.add(name)
         return neighbors
-

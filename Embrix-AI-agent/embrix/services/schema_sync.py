@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import hashlib
+
 from embrix.domain.results import DriftResult
 from embrix.domain.schema import SchemaSnapshot, TableMetadata
 from embrix.ports.database import Database
@@ -25,6 +27,14 @@ def _structure(table: TableMetadata) -> tuple:
     )
 
 
+def _snapshot_hash(snapshot: SchemaSnapshot) -> str:
+    structure = [
+        (name, _structure(table))
+        for name, table in sorted(snapshot.tables.items())
+    ]
+    return hashlib.sha256(repr(structure).encode("utf-8")).hexdigest()
+
+
 class SchemaSyncService:
     def __init__(
         self,
@@ -46,11 +56,12 @@ class SchemaSyncService:
         force_reindex: bool = False,
     ) -> DriftResult:
         old = self.repository.load() if self.repository.exists() else SchemaSnapshot()
-        new = self.database.introspect(
+        live = self.database.introspect(
             target_schemas=target_schemas,
             include_counts=self.include_counts,
             sample_rows=self.sample_rows,
         )
+        new = self._merge_scoped_snapshot(old, live, target_schemas)
 
         old_names = set(old.tables)
         new_names = set(new.tables)
@@ -92,6 +103,30 @@ class SchemaSyncService:
                 f"{len(modified)} modified, {len(removed)} removed."
             ),
         )
+
+    @staticmethod
+    def _merge_scoped_snapshot(
+        old: SchemaSnapshot,
+        live: SchemaSnapshot,
+        target_schemas: list[str] | None,
+    ) -> SchemaSnapshot:
+        """Preserve tables that were intentionally outside a scoped introspection."""
+        if not target_schemas:
+            return live
+
+        scope = set(target_schemas)
+        merged_tables = {
+            name: table
+            for name, table in old.tables.items()
+            if table.schema_name not in scope
+        }
+        merged_tables.update(live.tables)
+        merged = SchemaSnapshot(
+            tables=merged_tables,
+            last_synced_at=live.last_synced_at,
+        )
+        merged.version_hash = _snapshot_hash(merged)
+        return merged
 
     @staticmethod
     def _preserve_descriptions(old: SchemaSnapshot, new: SchemaSnapshot) -> None:

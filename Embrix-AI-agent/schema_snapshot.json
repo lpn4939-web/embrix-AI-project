@@ -1,6 +1,4 @@
 {
-  "version_hash": "956045f8518ceccb2459227b974d24a70e5e1e5820a3c578e5abc4c82d5d3922",
-  "last_synced_at": "2026-07-25T02:51:34.073650+00:00",
   "tables": {
     "core_backup.accout_iptv_17feb": {
       "schema_name": "core_backup",
@@ -746,9 +744,9 @@
           "nullable": true,
           "description": "Attribute storing Invoicedelivery.",
           "sample_values": [
-            "CORREO ELECTR\u00d3NICO",
-            "CORREO ELECTR\u00d3NICO",
-            "CORREO ELECTR\u00d3NICO"
+            "CORREO ELECTRÓNICO",
+            "CORREO ELECTRÓNICO",
+            "CORREO ELECTRÓNICO"
           ]
         },
         {
@@ -917,9 +915,9 @@
           "nullable": true,
           "description": "Attribute storing Invoicedelivery.",
           "sample_values": [
-            "CORREO ELECTR\u00d3NICO",
-            "CORREO ELECTR\u00d3NICO",
-            "CORREO ELECTR\u00d3NICO"
+            "CORREO ELECTRÓNICO",
+            "CORREO ELECTRÓNICO",
+            "CORREO ELECTRÓNICO"
           ]
         },
         {
@@ -3783,7 +3781,7 @@
           "nullable": true,
           "description": "Attribute storing Identitydocument.",
           "sample_values": [
-            "C\u00c9DULA JURIDICA",
+            "CÉDULA JURIDICA",
             "DIMEX"
           ]
         }
@@ -6283,7 +6281,7 @@
           "nullable": false,
           "description": "Attribute storing Description.",
           "sample_values": [
-            "Correcci\u00f3n",
+            "Corrección",
             "Se aplican solo a los contratos Coopeguanacaste",
             "Compensatorias ND"
           ]
@@ -6294,7 +6292,7 @@
           "nullable": true,
           "description": "Attribute storing Customreasoncode.",
           "sample_values": [
-            "Correcci\u00f3n",
+            "Corrección",
             "Interdepartamentales",
             "Compensatorias ND"
           ]
@@ -6605,8 +6603,8 @@
           "description": "Attribute storing Name.",
           "sample_values": [
             "Cuota Fonatel",
-            "CVG de Energ\u00eda",
-            "Alumbrado P\u00fablico Sin CVG"
+            "CVG de Energía",
+            "Alumbrado Público Sin CVG"
           ]
         },
         {
@@ -13472,7 +13470,7 @@
           "sample_values": [
             "Energia Consumida",
             "Energia Consumida CVG",
-            "Alumbrado P\u00fablico"
+            "Alumbrado Público"
           ]
         },
         {
@@ -13791,7 +13789,7 @@
           "sample_values": [
             "Nota credito",
             "Paquete de pago",
-            "Subscripci\u00f3n suspendida"
+            "Subscripción suspendida"
           ]
         },
         {
@@ -13834,7 +13832,7 @@
           "description": "Attribute storing Smstemplate.",
           "sample_values": [
             "Nota credito",
-            "Notificaci\u00f3n corta: Estimado cliente, Coopeguanacaste le comunica que el contrato de telecomunicacio"
+            "Notificación corta: Estimado cliente, Coopeguanacaste le comunica que el contrato de telecomunicacio"
           ]
         },
         {
@@ -13845,7 +13843,7 @@
           "sample_values": [
             "Nota credito",
             "Grupo de pago",
-            "Suspensi\u00f3n de servicios Coopeguanacaste Telecomunicaciones"
+            "Suspensión de servicios Coopeguanacaste Telecomunicaciones"
           ]
         },
         {
@@ -14389,7 +14387,7 @@
           "description": "Attribute storing Symbol.",
           "sample_values": [
             "CA$",
-            "\u20a1",
+            "₡",
             "$"
           ]
         },
@@ -16224,9 +16222,9 @@
           "nullable": true,
           "description": "Attribute storing Name.",
           "sample_values": [
-            "D\u00eda de Navidad-2024",
-            "D\u00eda de la abolici\u00f3n del ej\u00e9rcito-2024",
-            "D\u00eda de la Independencia-2024"
+            "Día de Navidad-2024",
+            "Día de la abolición del ejército-2024",
+            "Día de la Independencia-2024"
           ]
         },
         {
@@ -19485,8 +19483,8 @@
           "description": "Attribute storing Name.",
           "sample_values": [
             "CCP-SYSTEM-ROLE",
-            "M\u00f3dulo de Precios",
-            "M\u00f3dulo de Facturaci\u00f3n"
+            "Módulo de Precios",
+            "Módulo de Facturación"
           ]
         },
         {
@@ -19496,8 +19494,8 @@
           "description": "Attribute storing Description.",
           "sample_values": [
             "CCP-SYSTEM-ROLE",
-            "Acceso al m\u00f3dulo de precios",
-            "Acceso al M\u00f3dulo de Facturaci\u00f3n"
+            "Acceso al módulo de precios",
+            "Acceso al Módulo de Facturación"
           ]
         },
         {
@@ -19507,8 +19505,8 @@
           "description": "Attribute storing Type.",
           "sample_values": [
             "CCP-SYSTEM-ROLE",
-            "M\u00f3dulo de Precios",
-            "M\u00f3dulo de Facturaci\u00f3n"
+            "Módulo de Precios",
+            "Módulo de Facturación"
           ]
         },
         {
@@ -22828,7 +22826,7 @@
           "description": "Attribute storing Filepath.",
           "sample_values": [
             "coopegsbx/template/invoice/Icono_Fb.png",
-            "coopeg/template/invoice/Icono_Tele\u0301fono.png",
+            "coopeg/template/invoice/Icono_Teléfono.png",
             "coopeg/template/invoice/coopeg_invoice_stylesheet_v3.xsl"
           ]
         }
@@ -23802,7 +23800,7 @@
           "sample_values": [
             "MENA HERNANDEZ",
             "GUADAMUZ ARRIETA ",
-            "GOMEZ ZU\u00d1IGA"
+            "GOMEZ ZUÑIGA"
           ]
         },
         {
@@ -27591,9 +27589,9 @@
           "nullable": true,
           "description": "Attribute storing Customreason.",
           "sample_values": [
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC"
+            "Correción indicencia de FC",
+            "Correción indicencia de FC",
+            "Correción indicencia de FC"
           ]
         },
         {
@@ -27682,8 +27680,8 @@
           "description": "Attribute storing Notes.",
           "sample_values": [
             "Diferencia por servicio no instalado",
-            "Error en facturaci\u00f3n",
-            "Error en facturaci\u00f3n"
+            "Error en facturación",
+            "Error en facturación"
           ]
         },
         {
@@ -28140,8 +28138,8 @@
           "description": "Attribute storing Input.",
           "sample_values": [
             "{'type': 'BILL_ADJUSTMENT', 'notes': 'Diferencia por servicio no instalado', 'amount': 187.2, 'arTyp",
-            "{'type': 'BILL_ADJUSTMENT', 'notes': 'Error en facturaci\u00f3n', 'amount': 39.69, 'arType': 'CREDIT', 'i",
-            "{'type': 'BILL_ADJUSTMENT', 'notes': 'Error en facturaci\u00f3n', 'amount': 3172.28, 'arType': 'CREDIT', "
+            "{'type': 'BILL_ADJUSTMENT', 'notes': 'Error en facturación', 'amount': 39.69, 'arType': 'CREDIT', 'i",
+            "{'type': 'BILL_ADJUSTMENT', 'notes': 'Error en facturación', 'amount': 3172.28, 'arType': 'CREDIT', "
           ]
         },
         {
@@ -29460,7 +29458,7 @@
           "sample_values": [
             "QUALITY_OF_SERVICE",
             "DATA_ERROR",
-            "NC - Error en facturaci\u00f3n"
+            "NC - Error en facturación"
           ]
         },
         {
@@ -31939,8 +31937,8 @@
           "nullable": true,
           "description": "Attribute storing Identitydocument.",
           "sample_values": [
-            "C\u00c9DULA DE IDENTIDAD",
-            "C\u00c9DULA JURIDICA",
+            "CÉDULA DE IDENTIDAD",
+            "CÉDULA JURIDICA",
             "PASAPORTE"
           ]
         }
@@ -36600,9 +36598,9 @@
           "nullable": true,
           "description": "Attribute storing Reason.",
           "sample_values": [
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC"
+            "Correción indicencia de FC",
+            "Correción indicencia de FC",
+            "Correción indicencia de FC"
           ]
         },
         {
@@ -36622,9 +36620,9 @@
           "nullable": true,
           "description": "Attribute storing Name.",
           "sample_values": [
-            "Correci\u00f3n indicencia de FC - TELEVISION",
-            "Correci\u00f3n indicencia de FC - TELEVISION",
-            "Correci\u00f3n indicencia de FC - TELEVISION"
+            "Correción indicencia de FC - TELEVISION",
+            "Correción indicencia de FC - TELEVISION",
+            "Correción indicencia de FC - TELEVISION"
           ]
         },
         {
@@ -36865,9 +36863,9 @@
           "nullable": true,
           "description": "Attribute storing Reasondescription.",
           "sample_values": [
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC",
-            "Correci\u00f3n indicencia de FC"
+            "Correción indicencia de FC",
+            "Correción indicencia de FC",
+            "Correción indicencia de FC"
           ]
         },
         {
@@ -36887,9 +36885,9 @@
           "nullable": true,
           "description": "Attribute storing Notes.",
           "sample_values": [
-            "Error en facturaci\u00f3n",
-            "Error en facturaci\u00f3n",
-            "Error en facturaci\u00f3n"
+            "Error en facturación",
+            "Error en facturación",
+            "Error en facturación"
           ]
         },
         {
@@ -41105,7 +41103,7 @@
           "sample_values": [
             "description",
             "description",
-            "\u201cRecarga de saldo 5.000\u201d"
+            "“Recarga de saldo 5.000”"
           ]
         }
       ],
@@ -53377,7 +53375,7 @@
           "nullable": true,
           "description": "Quantitative numeric value representing Value.",
           "sample_values": [
-            "Sin Interconexi\u00f3n",
+            "Sin Interconexión",
             "Local",
             "Larga Distancia"
           ]
@@ -60471,7 +60469,7 @@
           "nullable": false,
           "description": "Attribute storing Street.",
           "sample_values": [
-            "GTE NICOYA QUIRIMAN DEL CRUCE DE GARCI MU\u00d1OZ 700MTS ESTE CASA BLANCA",
+            "GTE NICOYA QUIRIMAN DEL CRUCE DE GARCI MUÑOZ 700MTS ESTE CASA BLANCA",
             "CARRILLO BELEN  SANTA ANA BARRIO LA JUANISLAMA DEL ANTIGUO CORREO 1 KM AL OESTE",
             "CARRILLO- BELEN- CASTILLA DE ORO 500 ESTE DE LA ERMITA- CASA COLOR ROJO- ENTRADA A MANO IZQUIERDA"
           ]
@@ -60587,7 +60585,7 @@
           "nullable": true,
           "description": "Attribute storing Neighbourhood.",
           "sample_values": [
-            "QUIRIM\u00c1N",
+            "QUIRIMÁN",
             "JUANILAMA",
             "CASTILLA DE ORO"
           ]
@@ -61409,9 +61407,9 @@
           "nullable": true,
           "description": "Attribute storing Identitydocument.",
           "sample_values": [
-            "C\u00c9DULA DE IDENTIDAD",
-            "C\u00c9DULA DE IDENTIDAD",
-            "C\u00c9DULA JURIDICA"
+            "CÉDULA DE IDENTIDAD",
+            "CÉDULA DE IDENTIDAD",
+            "CÉDULA JURIDICA"
           ]
         }
       ],
@@ -70620,7 +70618,7 @@
           "sample_values": [
             "TV_ESTANDAR",
             "Test_Internet_Package",
-            "30 mbps + tv Est\u00e1ndar"
+            "30 mbps + tv Estándar"
           ]
         },
         {
@@ -70631,7 +70629,7 @@
           "sample_values": [
             "TV ESTANDAR",
             "Test_Internet_Package",
-            "30 mbps + tv Est\u00e1ndar"
+            "30 mbps + tv Estándar"
           ]
         },
         {
@@ -70642,7 +70640,7 @@
           "sample_values": [
             "TV ESTANDAR",
             "Test_Internet_Package",
-            "30 mbps + tv Est\u00e1ndar"
+            "30 mbps + tv Estándar"
           ]
         },
         {
@@ -70785,8 +70783,8 @@
           "description": "Foreign key or reference identifier for .",
           "sample_values": [
             "Test_Internet_Package",
-            "30 mbps + tv Est\u00e1ndar",
-            "30 mbps + tv Est\u00e1ndar"
+            "30 mbps + tv Estándar",
+            "30 mbps + tv Estándar"
           ]
         },
         {
@@ -73394,2262 +73392,6 @@
           "data_type": "character varying",
           "nullable": true,
           "description": "Attribute storing Programename.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.accounting_entry": {
-      "schema_name": "core_revenue",
-      "table_name": "accounting_entry",
-      "description": "Financial ledger and revenue recognition table tracking Accounting Entry.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": [
-            "1987",
-            "1988",
-            "1989"
-          ]
-        },
-        {
-          "name": "journalid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Journal.",
-          "sample_values": [
-            "2472",
-            "2472",
-            "2472"
-          ]
-        },
-        {
-          "name": "draccounttype",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Draccounttype.",
-          "sample_values": [
-            "BANK_ACCOUNT",
-            "BANK_ACCOUNT",
-            "BANK_ACCOUNT"
-          ]
-        },
-        {
-          "name": "drglaccount",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Drglaccount.",
-          "sample_values": [
-            "8-01-10-01-000",
-            "8-01-10-01-000",
-            "8-01-10-01-000"
-          ]
-        },
-        {
-          "name": "dramount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Dramount.",
-          "sample_values": [
-            "3628.340000",
-            "14070.800000",
-            "2650.440000"
-          ]
-        },
-        {
-          "name": "drcurrency",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Drcurrency.",
-          "sample_values": [
-            "CRC",
-            "CRC",
-            "CRC"
-          ]
-        },
-        {
-          "name": "craccounttype",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Craccounttype.",
-          "sample_values": [
-            "NON_TAX",
-            "NON_TAX",
-            "NON_TAX"
-          ]
-        },
-        {
-          "name": "crglaccount",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Crglaccount.",
-          "sample_values": [
-            "1-03-20-01-000",
-            "1-03-20-01-000",
-            "1-03-20-01-000"
-          ]
-        },
-        {
-          "name": "cramount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Cramount.",
-          "sample_values": [
-            "3628.340000",
-            "14070.800000",
-            "2650.440000"
-          ]
-        },
-        {
-          "name": "crcurrency",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Crcurrency.",
-          "sample_values": [
-            "CRC",
-            "CRC",
-            "CRC"
-          ]
-        },
-        {
-          "name": "objectid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Object.",
-          "sample_values": [
-            "P91",
-            "P91",
-            "P91"
-          ]
-        },
-        {
-          "name": "objecttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Objecttype.",
-          "sample_values": [
-            "PAYMENT",
-            "PAYMENT",
-            "PAYMENT"
-          ]
-        },
-        {
-          "name": "createddate",
-          "data_type": "timestamp without time zone",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": [
-            "2024-05-10 06:12:20.848887",
-            "2024-05-10 06:12:20.848887",
-            "2024-05-10 06:12:20.848887"
-          ]
-        },
-        {
-          "name": "accountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "00-00000"
-          ]
-        },
-        {
-          "name": "offsetaccountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Offsetaccountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "00-00000"
-          ]
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 184486
-    },
-    "core_revenue.config_accounting": {
-      "schema_name": "core_revenue",
-      "table_name": "config_accounting",
-      "description": "Financial ledger and revenue recognition table tracking Config Accounting.",
-      "columns": [
-        {
-          "name": "uuid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Uu.",
-          "sample_values": []
-        },
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "name",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Name.",
-          "sample_values": []
-        },
-        {
-          "name": "createddate",
-          "data_type": "timestamp without time zone",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.config_accounting_rules": {
-      "schema_name": "core_revenue",
-      "table_name": "config_accounting_rules",
-      "description": "Financial ledger and revenue recognition table tracking Config Accounting Rules.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "index",
-          "data_type": "integer",
-          "nullable": true,
-          "description": "Attribute storing Index.",
-          "sample_values": []
-        },
-        {
-          "name": "objecttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Objecttype.",
-          "sample_values": []
-        },
-        {
-          "name": "transactiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Transactiontype.",
-          "sample_values": []
-        },
-        {
-          "name": "dritemid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Dritem.",
-          "sample_values": []
-        },
-        {
-          "name": "critemid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Critem.",
-          "sample_values": []
-        },
-        {
-          "name": "drglaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Drglaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "draccounttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Draccounttype.",
-          "sample_values": []
-        },
-        {
-          "name": "craccounttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Craccounttype.",
-          "sample_values": []
-        },
-        {
-          "name": "crglaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Crglaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "currency",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Currency.",
-          "sample_values": []
-        },
-        {
-          "name": "description",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Description.",
-          "sample_values": []
-        },
-        {
-          "name": "status",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Current state or status code for .",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.config_revenue_sharing": {
-      "schema_name": "core_revenue",
-      "table_name": "config_revenue_sharing",
-      "description": "Financial ledger and revenue recognition table tracking Config Revenue Sharing.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "name",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Name.",
-          "sample_values": []
-        },
-        {
-          "name": "userid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for User.",
-          "sample_values": []
-        },
-        {
-          "name": "type",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Type.",
-          "sample_values": []
-        },
-        {
-          "name": "createddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.config_revenue_sharing_list": {
-      "schema_name": "core_revenue",
-      "table_name": "config_revenue_sharing_list",
-      "description": "Financial ledger and revenue recognition table tracking Config Revenue Sharing List.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "index",
-          "data_type": "integer",
-          "nullable": false,
-          "description": "Attribute storing Index.",
-          "sample_values": []
-        },
-        {
-          "name": "type",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Type.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuetrigger",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Revenuetrigger.",
-          "sample_values": []
-        },
-        {
-          "name": "servicetype",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Servicetype.",
-          "sample_values": []
-        },
-        {
-          "name": "transactiontype",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Transactiontype.",
-          "sample_values": []
-        },
-        {
-          "name": "priceofferid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Priceoffer.",
-          "sample_values": []
-        },
-        {
-          "name": "accountid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Account.",
-          "sample_values": []
-        },
-        {
-          "name": "overrideamount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Overrideamount.",
-          "sample_values": []
-        },
-        {
-          "name": "overridepercent",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Overridepercent.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.deferral_revenue_data": {
-      "schema_name": "core_revenue",
-      "table_name": "deferral_revenue_data",
-      "description": "Financial ledger and revenue recognition table tracking Deferral Revenue Data.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "transactionunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Transactionunit.",
-          "sample_values": []
-        },
-        {
-          "name": "serviceunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Serviceunit.",
-          "sample_values": []
-        },
-        {
-          "name": "resourceid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Resource.",
-          "sample_values": []
-        },
-        {
-          "name": "balanceunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Balanceunit.",
-          "sample_values": []
-        },
-        {
-          "name": "balanceunitindex",
-          "data_type": "integer",
-          "nullable": true,
-          "description": "Attribute storing Balanceunitindex.",
-          "sample_values": []
-        },
-        {
-          "name": "grantamount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Grantamount.",
-          "sample_values": []
-        },
-        {
-          "name": "currencyamount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Currencyamount.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuepergrant",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Revenuepergrant.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.ebs_detail_extract": {
-      "schema_name": "core_revenue",
-      "table_name": "ebs_detail_extract",
-      "description": "Financial ledger and revenue recognition table tracking Ebs Detail Extract.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": [
-            "2024",
-            "2024",
-            "2024"
-          ]
-        },
-        {
-          "name": "index",
-          "data_type": "integer",
-          "nullable": false,
-          "description": "Attribute storing Index.",
-          "sample_values": [
-            "1",
-            "2",
-            "3"
-          ]
-        },
-        {
-          "name": "segment1",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment1.",
-          "sample_values": []
-        },
-        {
-          "name": "segment2",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment2.",
-          "sample_values": []
-        },
-        {
-          "name": "segment3",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment3.",
-          "sample_values": []
-        },
-        {
-          "name": "segment4",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment4.",
-          "sample_values": []
-        },
-        {
-          "name": "segment5",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment5.",
-          "sample_values": []
-        },
-        {
-          "name": "segment6",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment6.",
-          "sample_values": []
-        },
-        {
-          "name": "credit",
-          "data_type": "numeric",
-          "nullable": false,
-          "description": "Attribute storing Credit.",
-          "sample_values": [
-            "71814.660000",
-            "871.540000",
-            "10721.660000"
-          ]
-        },
-        {
-          "name": "debit",
-          "data_type": "numeric",
-          "nullable": false,
-          "description": "Attribute storing Debit.",
-          "sample_values": [
-            "71814.660000",
-            "871.540000",
-            "10721.660000"
-          ]
-        },
-        {
-          "name": "batchid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Batch.",
-          "sample_values": [
-            "10024",
-            "10024",
-            "10024"
-          ]
-        },
-        {
-          "name": "batchname",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Batchname.",
-          "sample_values": [
-            "10024_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:12:20AM",
-            "10024_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:12:20AM",
-            "10024_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:12:20AM"
-          ]
-        },
-        {
-          "name": "chartofaccountid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Chartofaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "chartofaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Chartofaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "codecombination",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Codecombination.",
-          "sample_values": []
-        },
-        {
-          "name": "description",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Description.",
-          "sample_values": []
-        },
-        {
-          "name": "ledgerid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Ledger.",
-          "sample_values": []
-        },
-        {
-          "name": "accountedcr",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountedcr.",
-          "sample_values": []
-        },
-        {
-          "name": "accounteddr",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accounteddr.",
-          "sample_values": []
-        },
-        {
-          "name": "transactiondate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Transactiondate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "period",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Period.",
-          "sample_values": [
-            "May-24",
-            "May-24",
-            "May-24"
-          ]
-        },
-        {
-          "name": "gldate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Gldate occurred.",
-          "sample_values": [
-            "2024-05-10",
-            "2024-05-10",
-            "2024-05-10"
-          ]
-        },
-        {
-          "name": "reference1",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Reference1.",
-          "sample_values": []
-        },
-        {
-          "name": "reference2",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Reference2.",
-          "sample_values": []
-        },
-        {
-          "name": "reference10",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Reference10.",
-          "sample_values": []
-        },
-        {
-          "name": "reference11",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Reference11.",
-          "sample_values": []
-        },
-        {
-          "name": "segment3name",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Segment3Name.",
-          "sample_values": []
-        },
-        {
-          "name": "sellingcompany",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Sellingcompany.",
-          "sample_values": []
-        },
-        {
-          "name": "legalentity",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Legalentity.",
-          "sample_values": []
-        },
-        {
-          "name": "setofbooks",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Setofbooks.",
-          "sample_values": []
-        },
-        {
-          "name": "productcompany",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Productcompany.",
-          "sample_values": []
-        },
-        {
-          "name": "productline",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Productline.",
-          "sample_values": []
-        },
-        {
-          "name": "glaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Glaccount.",
-          "sample_values": [
-            "1-03-20-01-000",
-            "2-02-02-04-000",
-            "2-02-15-03-000"
-          ]
-        },
-        {
-          "name": "glsubaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Glsubaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "costcenter",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Costcenter.",
-          "sample_values": []
-        },
-        {
-          "name": "intercompany",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Intercompany.",
-          "sample_values": []
-        },
-        {
-          "name": "gloffset",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Gloffset.",
-          "sample_values": [
-            "8-01-10-01-000",
-            "1-03-20-01-000",
-            "1-03-20-01-000"
-          ]
-        },
-        {
-          "name": "country",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Country.",
-          "sample_values": []
-        },
-        {
-          "name": "currency",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Currency.",
-          "sample_values": []
-        },
-        {
-          "name": "itemid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Item.",
-          "sample_values": []
-        },
-        {
-          "name": "itemname",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Itemname.",
-          "sample_values": []
-        },
-        {
-          "name": "saleschannel",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Saleschannel.",
-          "sample_values": []
-        },
-        {
-          "name": "marketsegment",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Marketsegment.",
-          "sample_values": []
-        },
-        {
-          "name": "accounttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accounttype.",
-          "sample_values": []
-        },
-        {
-          "name": "accountsubtype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountsubtype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuetype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuetype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuerecognitiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuerecognitiontype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenueactivitytype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenueactivitytype.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "36-04000"
-          ]
-        },
-        {
-          "name": "offsetaccountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Offsetaccountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "00-00000"
-          ]
-        },
-        {
-          "name": "type",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Type.",
-          "sample_values": [
-            "PAYMENT_REVERSAL",
-            "CREDIT_NOTE",
-            "CREDIT_NOTE"
-          ]
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 791
-    },
-    "core_revenue.ebs_header_extract": {
-      "schema_name": "core_revenue",
-      "table_name": "ebs_header_extract",
-      "description": "Financial ledger and revenue recognition table tracking Ebs Header Extract.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": [
-            "2025",
-            "2026",
-            "2027"
-          ]
-        },
-        {
-          "name": "status",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Current state or status code for .",
-          "sample_values": [
-            "NEW",
-            "NEW",
-            "NEW"
-          ]
-        },
-        {
-          "name": "ledgerid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Ledger.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingdate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Accountingdate occurred.",
-          "sample_values": [
-            "2024-05-31",
-            "2024-05-31",
-            "2024-05-31"
-          ]
-        },
-        {
-          "name": "currencycode",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Currencycode.",
-          "sample_values": [
-            "CRC",
-            "CRC",
-            "CRC"
-          ]
-        },
-        {
-          "name": "createdby",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Timestamp recording when Createdby occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "actualflag",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Actualflag.",
-          "sample_values": []
-        },
-        {
-          "name": "extractstatus",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Current state or status code for Extrac.",
-          "sample_values": [
-            "SENT",
-            "SENT",
-            "SENT"
-          ]
-        },
-        {
-          "name": "type",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Type.",
-          "sample_values": [
-            "INVOICE",
-            "ACCOUNT_RECEIVABLE",
-            "INVOICE"
-          ]
-        },
-        {
-          "name": "category",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Category.",
-          "sample_values": [
-            "Sales Invoice",
-            "Account Receivable",
-            "Sales Invoice"
-          ]
-        },
-        {
-          "name": "period",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Period.",
-          "sample_values": [
-            "May-24",
-            "May-24",
-            "May-24"
-          ]
-        },
-        {
-          "name": "source",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Source.",
-          "sample_values": []
-        },
-        {
-          "name": "createddate",
-          "data_type": "timestamp without time zone",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": [
-            "2024-05-10 06:18:23.226797",
-            "2024-05-10 06:21:15.315425",
-            "2024-05-10 06:21:41.127890"
-          ]
-        },
-        {
-          "name": "batchid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Batch.",
-          "sample_values": [
-            "10025",
-            "10026",
-            "10027"
-          ]
-        },
-        {
-          "name": "batchname",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Batchname.",
-          "sample_values": [
-            "10025_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:18:23AM",
-            "10026_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:21:15AM",
-            "10027_EMB May2024 EMBRIX IMPORTED  10-MAY-2024 06:21:41AM"
-          ]
-        },
-        {
-          "name": "filepath",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Filepath.",
-          "sample_values": []
-        },
-        {
-          "name": "inputdate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Inputdate occurred.",
-          "sample_values": [
-            "2024-05-05",
-            "2024-05-07",
-            "2024-05-06"
-          ]
-        },
-        {
-          "name": "unearnedjnlbatchid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Unearnedjnlbatch.",
-          "sample_values": [
-            "10025",
-            "10026",
-            "10027"
-          ]
-        },
-        {
-          "name": "earnedjnlbatchid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Earnedjnlbatch.",
-          "sample_values": [
-            "10025",
-            "10026",
-            "10027"
-          ]
-        },
-        {
-          "name": "refid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Ref.",
-          "sample_values": [
-            "REF-102",
-            "REF-103",
-            "REF-104"
-          ]
-        },
-        {
-          "name": "externalrefid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Externalref.",
-          "sample_values": [
-            "EB00000007",
-            "EB00000008",
-            "EB00000009"
-          ]
-        },
-        {
-          "name": "merchant",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Merchant.",
-          "sample_values": [
-            "COOPEWEB",
-            "COOPEWEB",
-            "COOPEWEB"
-          ]
-        },
-        {
-          "name": "gatewaytype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Gatewaytype.",
-          "sample_values": [
-            "FINANCE_GATEWAY",
-            "FINANCE_GATEWAY",
-            "FINANCE_GATEWAY"
-          ]
-        },
-        {
-          "name": "modifieddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Modifieddate occurred.",
-          "sample_values": [
-            "2024-05-10",
-            "2024-05-10",
-            "2024-05-10"
-          ]
-        },
-        {
-          "name": "count",
-          "data_type": "integer",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Count.",
-          "sample_values": [
-            "17",
-            "56",
-            "29"
-          ]
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 172
-    },
-    "core_revenue.reference_revenue_journal": {
-      "schema_name": "core_revenue",
-      "table_name": "reference_revenue_journal",
-      "description": "Financial ledger and revenue recognition table tracking Reference Revenue Journal.",
-      "columns": [
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": []
-        },
-        {
-          "name": "referenceid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Reference.",
-          "sample_values": []
-        },
-        {
-          "name": "createddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuestartdate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Revenuestartdate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "revenueenddate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Revenueenddate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "sellingcompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Sellingcompany.",
-          "sample_values": []
-        },
-        {
-          "name": "legalentity",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Legalentity.",
-          "sample_values": []
-        },
-        {
-          "name": "setofbooks",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Setofbooks.",
-          "sample_values": []
-        },
-        {
-          "name": "productcompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Productcompany.",
-          "sample_values": []
-        },
-        {
-          "name": "productline",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Productline.",
-          "sample_values": []
-        },
-        {
-          "name": "glaccount",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Glaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "glsubaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Glsubaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "costcenter",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Costcenter.",
-          "sample_values": []
-        },
-        {
-          "name": "intercompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Intercompany.",
-          "sample_values": []
-        },
-        {
-          "name": "gloffset",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Gloffset.",
-          "sample_values": []
-        },
-        {
-          "name": "country",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Country.",
-          "sample_values": []
-        },
-        {
-          "name": "currency",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Currency.",
-          "sample_values": []
-        },
-        {
-          "name": "accountid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Account.",
-          "sample_values": []
-        },
-        {
-          "name": "billunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Billunit.",
-          "sample_values": []
-        },
-        {
-          "name": "billed",
-          "data_type": "boolean",
-          "nullable": false,
-          "description": "Attribute storing Billed.",
-          "sample_values": []
-        },
-        {
-          "name": "transactionunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Transactionunit.",
-          "sample_values": []
-        },
-        {
-          "name": "aropsunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Aropsunit.",
-          "sample_values": []
-        },
-        {
-          "name": "itemid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Item.",
-          "sample_values": []
-        },
-        {
-          "name": "itemsplitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Itemsplit.",
-          "sample_values": []
-        },
-        {
-          "name": "itemname",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Itemname.",
-          "sample_values": []
-        },
-        {
-          "name": "amount",
-          "data_type": "numeric",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Amount.",
-          "sample_values": []
-        },
-        {
-          "name": "saleschannel",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Saleschannel.",
-          "sample_values": []
-        },
-        {
-          "name": "marketsegment",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Marketsegment.",
-          "sample_values": []
-        },
-        {
-          "name": "accounttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accounttype.",
-          "sample_values": []
-        },
-        {
-          "name": "accountsubtype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountsubtype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuetype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuetype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenuerecognitiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuerecognitiontype.",
-          "sample_values": []
-        },
-        {
-          "name": "revenueactivitytype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenueactivitytype.",
-          "sample_values": []
-        },
-        {
-          "name": "transactiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Transactiontype.",
-          "sample_values": []
-        },
-        {
-          "name": "artype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Artype.",
-          "sample_values": []
-        },
-        {
-          "name": "status",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Current state or status code for .",
-          "sample_values": []
-        },
-        {
-          "name": "extractbatchid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Extractbatch.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingperiod",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingperiod.",
-          "sample_values": []
-        },
-        {
-          "name": "modifieddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Modifieddate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "modifiedstatusdate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Modifiedstatusdate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingcode.",
-          "sample_values": []
-        },
-        {
-          "name": "offsetaccountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Offsetaccountingcode.",
-          "sample_values": []
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 0
-    },
-    "core_revenue.revenue_journal": {
-      "schema_name": "core_revenue",
-      "table_name": "revenue_journal",
-      "description": "Financial ledger and revenue recognition table tracking Revenue Journal.",
-      "columns": [
-        {
-          "name": "uuid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Uu.",
-          "sample_values": [
-            "dcfe86f7-2630-4918-b1b0-50a2c8945025",
-            "74f60e42-c2a0-42b0-9238-d4eebbb752d9",
-            "c1c112fb-9ae5-4d11-a12d-a38d0d868ca2"
-          ]
-        },
-        {
-          "name": "id",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for .",
-          "sample_values": [
-            "912003",
-            "627160",
-            "627181"
-          ]
-        },
-        {
-          "name": "referenceid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Reference.",
-          "sample_values": []
-        },
-        {
-          "name": "createddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Createddate occurred.",
-          "sample_values": [
-            "2031-09-01",
-            "2025-02-01",
-            "2025-02-01"
-          ]
-        },
-        {
-          "name": "revenuestartdate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Revenuestartdate occurred.",
-          "sample_values": [
-            "2031-09-01",
-            "2025-02-01",
-            "2025-02-01"
-          ]
-        },
-        {
-          "name": "revenueenddate",
-          "data_type": "date",
-          "nullable": false,
-          "description": "Timestamp recording when Revenueenddate occurred.",
-          "sample_values": [
-            "2031-09-01",
-            "2025-03-01",
-            "2025-02-01"
-          ]
-        },
-        {
-          "name": "sellingcompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Sellingcompany.",
-          "sample_values": [
-            "0900",
-            "0900",
-            "0900"
-          ]
-        },
-        {
-          "name": "legalentity",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Legalentity.",
-          "sample_values": [
-            "Coopeguanacaste",
-            "Coopeguanacaste",
-            "Coopeguanacaste"
-          ]
-        },
-        {
-          "name": "setofbooks",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Setofbooks.",
-          "sample_values": [
-            "1",
-            "1",
-            "1"
-          ]
-        },
-        {
-          "name": "productcompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Productcompany.",
-          "sample_values": [
-            "0900",
-            "0900",
-            "0900"
-          ]
-        },
-        {
-          "name": "productline",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Productline.",
-          "sample_values": [
-            "DEFAULT",
-            "DEFAULT",
-            "DEFAULT"
-          ]
-        },
-        {
-          "name": "glaccount",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Glaccount.",
-          "sample_values": [
-            "2-02-02-04-000",
-            "4-03-02-00-000",
-            "2-02-15-03-000"
-          ]
-        },
-        {
-          "name": "glsubaccount",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Glsubaccount.",
-          "sample_values": []
-        },
-        {
-          "name": "costcenter",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Costcenter.",
-          "sample_values": [
-            "000",
-            "000",
-            "000"
-          ]
-        },
-        {
-          "name": "intercompany",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Intercompany.",
-          "sample_values": [
-            "0900",
-            "0900",
-            "0900"
-          ]
-        },
-        {
-          "name": "gloffset",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Gloffset.",
-          "sample_values": [
-            "1-03-20-01-000",
-            "1-03-20-01-000",
-            "1-03-20-01-000"
-          ]
-        },
-        {
-          "name": "country",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Country.",
-          "sample_values": [
-            "CRI",
-            "CRI",
-            "CRI"
-          ]
-        },
-        {
-          "name": "currency",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Currency.",
-          "sample_values": [
-            "CRC",
-            "CRC",
-            "CRC"
-          ]
-        },
-        {
-          "name": "accountid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Account.",
-          "sample_values": [
-            "230137",
-            "178816",
-            "178816"
-          ]
-        },
-        {
-          "name": "billunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Billunit.",
-          "sample_values": [
-            "282513",
-            "218737",
-            "218737"
-          ]
-        },
-        {
-          "name": "billed",
-          "data_type": "boolean",
-          "nullable": false,
-          "description": "Attribute storing Billed.",
-          "sample_values": [
-            "True",
-            "True",
-            "True"
-          ]
-        },
-        {
-          "name": "transactionunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Transactionunit.",
-          "sample_values": [
-            "T-1375556",
-            "T-1087201",
-            "T-1087222"
-          ]
-        },
-        {
-          "name": "aropsunitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Aropsunit.",
-          "sample_values": []
-        },
-        {
-          "name": "itemid",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Foreign key or reference identifier for Item.",
-          "sample_values": [
-            "I_IMP_CR",
-            "I_INT",
-            "I_IMP_IVA"
-          ]
-        },
-        {
-          "name": "itemsplitid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Itemsplit.",
-          "sample_values": []
-        },
-        {
-          "name": "itemname",
-          "data_type": "character varying",
-          "nullable": false,
-          "description": "Attribute storing Itemname.",
-          "sample_values": [
-            "CRUZ ROJA",
-            "INTERNET",
-            "IVA"
-          ]
-        },
-        {
-          "name": "amount",
-          "data_type": "numeric",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Amount.",
-          "sample_values": [
-            "36.280000",
-            "15924.800000",
-            "2070.220000"
-          ]
-        },
-        {
-          "name": "amountrecognized",
-          "data_type": "numeric",
-          "nullable": false,
-          "description": "Quantitative numeric value representing Amountrecognized.",
-          "sample_values": [
-            "36.280000",
-            "15924.800000",
-            "2070.220000"
-          ]
-        },
-        {
-          "name": "saleschannel",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Saleschannel.",
-          "sample_values": [
-            "NONE",
-            "NONE",
-            "NONE"
-          ]
-        },
-        {
-          "name": "marketsegment",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Marketsegment.",
-          "sample_values": [
-            "NONE",
-            "NONE",
-            "NONE"
-          ]
-        },
-        {
-          "name": "accounttype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accounttype.",
-          "sample_values": [
-            "RESIDENTIAL",
-            "RESIDENTIAL",
-            "RESIDENTIAL"
-          ]
-        },
-        {
-          "name": "accountsubtype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountsubtype.",
-          "sample_values": [
-            "NONE",
-            "NONE",
-            "NONE"
-          ]
-        },
-        {
-          "name": "revenuetype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuetype.",
-          "sample_values": [
-            "SUBSCRIPTION",
-            "SUBSCRIPTION",
-            "SUBSCRIPTION"
-          ]
-        },
-        {
-          "name": "revenuerecognitiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenuerecognitiontype.",
-          "sample_values": [
-            "IMMEDIATE",
-            "IMMEDIATE",
-            "IMMEDIATE"
-          ]
-        },
-        {
-          "name": "revenueactivitytype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Revenueactivitytype.",
-          "sample_values": [
-            "BILLING",
-            "BILLING",
-            "BILLING"
-          ]
-        },
-        {
-          "name": "transactiontype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Transactiontype.",
-          "sample_values": [
-            "TAX",
-            "FORWARD_RECURRING",
-            "TAX"
-          ]
-        },
-        {
-          "name": "artype",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Artype.",
-          "sample_values": []
-        },
-        {
-          "name": "status",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Current state or status code for .",
-          "sample_values": [
-            "BILLED",
-            "BILLED",
-            "BILLED"
-          ]
-        },
-        {
-          "name": "extractbatchid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Extractbatch.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingperiod",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingperiod.",
-          "sample_values": []
-        },
-        {
-          "name": "modifieddate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Modifieddate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "modifiedstatusdate",
-          "data_type": "date",
-          "nullable": true,
-          "description": "Timestamp recording when Modifiedstatusdate occurred.",
-          "sample_values": []
-        },
-        {
-          "name": "referencebatchid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Referencebatch.",
-          "sample_values": []
-        },
-        {
-          "name": "sourcecurrency",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Sourcecurrency.",
-          "sample_values": [
-            "CRC",
-            "CRC",
-            "CRC"
-          ]
-        },
-        {
-          "name": "sourceamount",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Sourceamount.",
-          "sample_values": [
-            "36.280000",
-            "15924.800000",
-            "2070.220000"
-          ]
-        },
-        {
-          "name": "exchangerate",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Exchangerate.",
-          "sample_values": []
-        },
-        {
-          "name": "accountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Accountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "36-04000"
-          ]
-        },
-        {
-          "name": "offsetaccountingcode",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Quantitative numeric value representing Offsetaccountingcode.",
-          "sample_values": [
-            "00-00000",
-            "00-00000",
-            "00-00000"
-          ]
-        }
-      ],
-      "primary_key": [],
-      "foreign_keys": [],
-      "row_count": 2104531
-    },
-    "core_revenue.shm_historic_pnl_data": {
-      "schema_name": "core_revenue",
-      "table_name": "shm_historic_pnl_data",
-      "description": "Financial ledger and revenue recognition table tracking Shm Historic Pnl Data.",
-      "columns": [
-        {
-          "name": "employeeid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Employee.",
-          "sample_values": []
-        },
-        {
-          "name": "employeename",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Employeename.",
-          "sample_values": []
-        },
-        {
-          "name": "status",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Current state or status code for .",
-          "sample_values": []
-        },
-        {
-          "name": "jobtitle",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Jobtitle.",
-          "sample_values": []
-        },
-        {
-          "name": "clientid",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Foreign key or reference identifier for Client.",
-          "sample_values": []
-        },
-        {
-          "name": "clientname",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Clientname.",
-          "sample_values": []
-        },
-        {
-          "name": "clientjobtitle",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Clientjobtitle.",
-          "sample_values": []
-        },
-        {
-          "name": "monthonegrosssal",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthonegrosssal.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtwogrosssal",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtwogrosssal.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreegrosssal",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreegrosssal.",
-          "sample_values": []
-        },
-        {
-          "name": "totalgrosssal",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Totalgrosssal.",
-          "sample_values": []
-        },
-        {
-          "name": "monthoneactualcost",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthoneactualcost.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtwoactualcost",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtwoactualcost.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreeactualcost",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreeactualcost.",
-          "sample_values": []
-        },
-        {
-          "name": "totalactualcost",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Totalactualcost.",
-          "sample_values": []
-        },
-        {
-          "name": "monthonerevenueusd",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthonerevenueusd.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtworevenueusd",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtworevenueusd.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreerevenueusd",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreerevenueusd.",
-          "sample_values": []
-        },
-        {
-          "name": "totalrevenueusd",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Totalrevenueusd.",
-          "sample_values": []
-        },
-        {
-          "name": "monthonerevenuemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthonerevenuemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtworevenuemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtworevenuemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreerevenuemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreerevenuemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "totalrevenuemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Totalrevenuemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "monthoneactualincomemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthoneactualincomemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtwoactualincomemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtwoactualincomemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreeactualincomemxn",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreeactualincomemxn.",
-          "sample_values": []
-        },
-        {
-          "name": "totalactualincome",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Totalactualincome.",
-          "sample_values": []
-        },
-        {
-          "name": "monthonesalarytobilling",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthonesalarytobilling.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtwosalarytobilling",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monthtwosalarytobilling.",
-          "sample_values": []
-        },
-        {
-          "name": "monththreesalarytobilling",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Monththreesalarytobilling.",
-          "sample_values": []
-        },
-        {
-          "name": "averagesalarytobilling",
-          "data_type": "numeric",
-          "nullable": true,
-          "description": "Attribute storing Averagesalarytobilling.",
-          "sample_values": []
-        },
-        {
-          "name": "monthone",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Monthone.",
-          "sample_values": []
-        },
-        {
-          "name": "monthtwo",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Monthtwo.",
-          "sample_values": []
-        },
-        {
-          "name": "monththree",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Monththree.",
-          "sample_values": []
-        },
-        {
-          "name": "quarter",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Quarter.",
-          "sample_values": []
-        },
-        {
-          "name": "year",
-          "data_type": "character varying",
-          "nullable": true,
-          "description": "Attribute storing Year.",
           "sample_values": []
         }
       ],
@@ -81094,6 +78836,2249 @@
       "primary_key": [],
       "foreign_keys": [],
       "row_count": 7413
+    },
+    "core_revenue.accounting_entry": {
+      "schema_name": "core_revenue",
+      "table_name": "accounting_entry",
+      "description": "Financial ledger and revenue recognition table tracking Accounting Entry.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "journalid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Journal.",
+          "sample_values": []
+        },
+        {
+          "name": "draccounttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Draccounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "drglaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Drglaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "dramount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Dramount.",
+          "sample_values": []
+        },
+        {
+          "name": "drcurrency",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Drcurrency.",
+          "sample_values": []
+        },
+        {
+          "name": "craccounttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Craccounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "crglaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Crglaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "cramount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Cramount.",
+          "sample_values": []
+        },
+        {
+          "name": "crcurrency",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Crcurrency.",
+          "sample_values": []
+        },
+        {
+          "name": "objectid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Object.",
+          "sample_values": []
+        },
+        {
+          "name": "objecttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Objecttype.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "TIMESTAMP",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingcode.",
+          "sample_values": []
+        },
+        {
+          "name": "offsetaccountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Offsetaccountingcode.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [
+        {
+          "source_column": "objecttype",
+          "target_schema": "core_enums",
+          "target_table": "accounting_rules_object_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.config_accounting": {
+      "schema_name": "core_revenue",
+      "table_name": "config_accounting",
+      "description": "Financial ledger and revenue recognition table tracking Config Accounting.",
+      "columns": [
+        {
+          "name": "uuid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Uu.",
+          "sample_values": []
+        },
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "name",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Name.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "TIMESTAMP",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [],
+      "row_count": null
+    },
+    "core_revenue.config_accounting_rules": {
+      "schema_name": "core_revenue",
+      "table_name": "config_accounting_rules",
+      "description": "Financial ledger and revenue recognition table tracking Config Accounting Rules.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "index",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Attribute storing Index.",
+          "sample_values": []
+        },
+        {
+          "name": "objecttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Objecttype.",
+          "sample_values": []
+        },
+        {
+          "name": "transactiontype",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Transactiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "dritemid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Dritem.",
+          "sample_values": []
+        },
+        {
+          "name": "critemid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Critem.",
+          "sample_values": []
+        },
+        {
+          "name": "drglaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Drglaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "draccounttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Draccounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "craccounttype",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Craccounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "crglaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Crglaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "currency",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Currency.",
+          "sample_values": []
+        },
+        {
+          "name": "description",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Description.",
+          "sample_values": []
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Current state or status code for .",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [
+        {
+          "source_column": "craccounttype",
+          "target_schema": "core_enums",
+          "target_table": "debit_account_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "draccounttype",
+          "target_schema": "core_enums",
+          "target_table": "debit_account_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "id",
+          "target_schema": "core_revenue",
+          "target_table": "config_accounting",
+          "target_column": "id"
+        },
+        {
+          "source_column": "objecttype",
+          "target_schema": "core_enums",
+          "target_table": "accounting_rules_object_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "status",
+          "target_schema": "core_enums",
+          "target_table": "generic_status",
+          "target_column": "name"
+        },
+        {
+          "source_column": "transactiontype",
+          "target_schema": "core_enums",
+          "target_table": "transaction_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.config_revenue_sharing": {
+      "schema_name": "core_revenue",
+      "table_name": "config_revenue_sharing",
+      "description": "Financial ledger and revenue recognition table tracking Config Revenue Sharing.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "name",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Name.",
+          "sample_values": []
+        },
+        {
+          "name": "userid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for User.",
+          "sample_values": []
+        },
+        {
+          "name": "type",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Type.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "source_column": "type",
+          "target_schema": "core_enums",
+          "target_table": "pricing_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.config_revenue_sharing_list": {
+      "schema_name": "core_revenue",
+      "table_name": "config_revenue_sharing_list",
+      "description": "Financial ledger and revenue recognition table tracking Config Revenue Sharing List.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "index",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Attribute storing Index.",
+          "sample_values": []
+        },
+        {
+          "name": "type",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Type.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuetrigger",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Revenuetrigger.",
+          "sample_values": []
+        },
+        {
+          "name": "servicetype",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Servicetype.",
+          "sample_values": []
+        },
+        {
+          "name": "transactiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Transactiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "priceofferid",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Priceoffer.",
+          "sample_values": []
+        },
+        {
+          "name": "accountid",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Account.",
+          "sample_values": []
+        },
+        {
+          "name": "overrideamount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Overrideamount.",
+          "sample_values": []
+        },
+        {
+          "name": "overridepercent",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Attribute storing Overridepercent.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [
+        {
+          "source_column": "accountid",
+          "target_schema": "core_engine",
+          "target_table": "account",
+          "target_column": "id"
+        },
+        {
+          "source_column": "id",
+          "target_schema": "core_revenue",
+          "target_table": "config_revenue_sharing",
+          "target_column": "id"
+        },
+        {
+          "source_column": "revenuetrigger",
+          "target_schema": "core_enums",
+          "target_table": "revenue_sharing_trigger",
+          "target_column": "name"
+        },
+        {
+          "source_column": "servicetype",
+          "target_schema": "core_enums",
+          "target_table": "service_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "transactiontype",
+          "target_schema": "core_enums",
+          "target_table": "transaction_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "type",
+          "target_schema": "core_enums",
+          "target_table": "pricing_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.deferral_revenue_data": {
+      "schema_name": "core_revenue",
+      "table_name": "deferral_revenue_data",
+      "description": "Financial ledger and revenue recognition table tracking Deferral Revenue Data.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "transactionunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Transactionunit.",
+          "sample_values": []
+        },
+        {
+          "name": "serviceunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Serviceunit.",
+          "sample_values": []
+        },
+        {
+          "name": "resourceid",
+          "data_type": "VARCHAR(50)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Resource.",
+          "sample_values": []
+        },
+        {
+          "name": "balanceunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Balanceunit.",
+          "sample_values": []
+        },
+        {
+          "name": "balanceunitindex",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Attribute storing Balanceunitindex.",
+          "sample_values": []
+        },
+        {
+          "name": "grantamount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Grantamount.",
+          "sample_values": []
+        },
+        {
+          "name": "currencyamount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Currencyamount.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuepergrant",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Attribute storing Revenuepergrant.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [
+        {
+          "source_column": "id",
+          "target_schema": "core_revenue",
+          "target_table": "revenue_journal",
+          "target_column": "id"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.ebs_detail_extract": {
+      "schema_name": "core_revenue",
+      "table_name": "ebs_detail_extract",
+      "description": "Financial ledger and revenue recognition table tracking Ebs Detail Extract.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "index",
+          "data_type": "INTEGER",
+          "nullable": false,
+          "description": "Attribute storing Index.",
+          "sample_values": []
+        },
+        {
+          "name": "segment1",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment1.",
+          "sample_values": []
+        },
+        {
+          "name": "segment2",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment2.",
+          "sample_values": []
+        },
+        {
+          "name": "segment3",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment3.",
+          "sample_values": []
+        },
+        {
+          "name": "segment4",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment4.",
+          "sample_values": []
+        },
+        {
+          "name": "segment5",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment5.",
+          "sample_values": []
+        },
+        {
+          "name": "segment6",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Segment6.",
+          "sample_values": []
+        },
+        {
+          "name": "credit",
+          "data_type": "NUMERIC",
+          "nullable": false,
+          "description": "Attribute storing Credit.",
+          "sample_values": []
+        },
+        {
+          "name": "debit",
+          "data_type": "NUMERIC",
+          "nullable": false,
+          "description": "Attribute storing Debit.",
+          "sample_values": []
+        },
+        {
+          "name": "batchid",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Batch.",
+          "sample_values": []
+        },
+        {
+          "name": "batchname",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Batchname.",
+          "sample_values": []
+        },
+        {
+          "name": "chartofaccountid",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Chartofaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "chartofaccount",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Chartofaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "codecombination",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Codecombination.",
+          "sample_values": []
+        },
+        {
+          "name": "description",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Description.",
+          "sample_values": []
+        },
+        {
+          "name": "ledgerid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Ledger.",
+          "sample_values": []
+        },
+        {
+          "name": "accountedcr",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountedcr.",
+          "sample_values": []
+        },
+        {
+          "name": "accounteddr",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accounteddr.",
+          "sample_values": []
+        },
+        {
+          "name": "transactiondate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Transactiondate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "period",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Period.",
+          "sample_values": []
+        },
+        {
+          "name": "gldate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Gldate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "reference1",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Reference1.",
+          "sample_values": []
+        },
+        {
+          "name": "reference2",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Reference2.",
+          "sample_values": []
+        },
+        {
+          "name": "reference10",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Reference10.",
+          "sample_values": []
+        },
+        {
+          "name": "reference11",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Reference11.",
+          "sample_values": []
+        },
+        {
+          "name": "segment3name",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Segment3Name.",
+          "sample_values": []
+        },
+        {
+          "name": "sellingcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Sellingcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "legalentity",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Legalentity.",
+          "sample_values": []
+        },
+        {
+          "name": "setofbooks",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Setofbooks.",
+          "sample_values": []
+        },
+        {
+          "name": "productcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Productcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "productline",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Productline.",
+          "sample_values": []
+        },
+        {
+          "name": "glaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Glaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "glsubaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Glsubaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "costcenter",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Costcenter.",
+          "sample_values": []
+        },
+        {
+          "name": "intercompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Intercompany.",
+          "sample_values": []
+        },
+        {
+          "name": "gloffset",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Gloffset.",
+          "sample_values": []
+        },
+        {
+          "name": "country",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Country.",
+          "sample_values": []
+        },
+        {
+          "name": "currency",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Currency.",
+          "sample_values": []
+        },
+        {
+          "name": "itemid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Item.",
+          "sample_values": []
+        },
+        {
+          "name": "itemname",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Itemname.",
+          "sample_values": []
+        },
+        {
+          "name": "saleschannel",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Saleschannel.",
+          "sample_values": []
+        },
+        {
+          "name": "marketsegment",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Marketsegment.",
+          "sample_values": []
+        },
+        {
+          "name": "accounttype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "accountsubtype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountsubtype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuetype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuetype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuerecognitiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuerecognitiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenueactivitytype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenueactivitytype.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingcode.",
+          "sample_values": []
+        },
+        {
+          "name": "offsetaccountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Offsetaccountingcode.",
+          "sample_values": []
+        },
+        {
+          "name": "type",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Type.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [
+        {
+          "source_column": "accountsubtype",
+          "target_schema": "core_enums",
+          "target_table": "account_sub_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "accounttype",
+          "target_schema": "core_enums",
+          "target_table": "account_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "itemid",
+          "target_schema": "core_pricing",
+          "target_table": "item",
+          "target_column": "id"
+        },
+        {
+          "source_column": "marketsegment",
+          "target_schema": "core_enums",
+          "target_table": "market_segment",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenueactivitytype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_activity_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuerecognitiontype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_recognition_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuetype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "saleschannel",
+          "target_schema": "core_enums",
+          "target_table": "sales_channel",
+          "target_column": "name"
+        },
+        {
+          "source_column": "type",
+          "target_schema": "core_enums",
+          "target_table": "ebs_extract_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.ebs_header_extract": {
+      "schema_name": "core_revenue",
+      "table_name": "ebs_header_extract",
+      "description": "Financial ledger and revenue recognition table tracking Ebs Header Extract.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Current state or status code for .",
+          "sample_values": []
+        },
+        {
+          "name": "ledgerid",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Ledger.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingdate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Accountingdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "currencycode",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Currencycode.",
+          "sample_values": []
+        },
+        {
+          "name": "createdby",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Timestamp recording when Createdby occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "actualflag",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Actualflag.",
+          "sample_values": []
+        },
+        {
+          "name": "extractstatus",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Current state or status code for Extrac.",
+          "sample_values": []
+        },
+        {
+          "name": "type",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Type.",
+          "sample_values": []
+        },
+        {
+          "name": "category",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Category.",
+          "sample_values": []
+        },
+        {
+          "name": "period",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Attribute storing Period.",
+          "sample_values": []
+        },
+        {
+          "name": "source",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Source.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "TIMESTAMP",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "batchid",
+          "data_type": "VARCHAR(100)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Batch.",
+          "sample_values": []
+        },
+        {
+          "name": "batchname",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Batchname.",
+          "sample_values": []
+        },
+        {
+          "name": "filepath",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Filepath.",
+          "sample_values": []
+        },
+        {
+          "name": "inputdate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Inputdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "unearnedjnlbatchid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Unearnedjnlbatch.",
+          "sample_values": []
+        },
+        {
+          "name": "earnedjnlbatchid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Earnedjnlbatch.",
+          "sample_values": []
+        },
+        {
+          "name": "refid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Ref.",
+          "sample_values": []
+        },
+        {
+          "name": "externalrefid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Externalref.",
+          "sample_values": []
+        },
+        {
+          "name": "merchant",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Merchant.",
+          "sample_values": []
+        },
+        {
+          "name": "gatewaytype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Gatewaytype.",
+          "sample_values": []
+        },
+        {
+          "name": "modifieddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Modifieddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "count",
+          "data_type": "INTEGER",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Count.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "source_column": "extractstatus",
+          "target_schema": "core_enums",
+          "target_table": "ebs_extract_status",
+          "target_column": "name"
+        },
+        {
+          "source_column": "gatewaytype",
+          "target_schema": "core_enums",
+          "target_table": "gateway_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "type",
+          "target_schema": "core_enums",
+          "target_table": "ebs_extract_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.reference_revenue_journal": {
+      "schema_name": "core_revenue",
+      "table_name": "reference_revenue_journal",
+      "description": "Financial ledger and revenue recognition table tracking Reference Revenue Journal.",
+      "columns": [
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "referenceid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Reference.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuestartdate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Revenuestartdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "revenueenddate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Revenueenddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "sellingcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Sellingcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "legalentity",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Legalentity.",
+          "sample_values": []
+        },
+        {
+          "name": "setofbooks",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Setofbooks.",
+          "sample_values": []
+        },
+        {
+          "name": "productcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Productcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "productline",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Productline.",
+          "sample_values": []
+        },
+        {
+          "name": "glaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Glaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "glsubaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Glsubaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "costcenter",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Costcenter.",
+          "sample_values": []
+        },
+        {
+          "name": "intercompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Intercompany.",
+          "sample_values": []
+        },
+        {
+          "name": "gloffset",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Gloffset.",
+          "sample_values": []
+        },
+        {
+          "name": "country",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Country.",
+          "sample_values": []
+        },
+        {
+          "name": "currency",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Currency.",
+          "sample_values": []
+        },
+        {
+          "name": "accountid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Account.",
+          "sample_values": []
+        },
+        {
+          "name": "billunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Billunit.",
+          "sample_values": []
+        },
+        {
+          "name": "billed",
+          "data_type": "BOOLEAN",
+          "nullable": false,
+          "description": "Attribute storing Billed.",
+          "sample_values": []
+        },
+        {
+          "name": "transactionunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Transactionunit.",
+          "sample_values": []
+        },
+        {
+          "name": "aropsunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Aropsunit.",
+          "sample_values": []
+        },
+        {
+          "name": "itemid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Item.",
+          "sample_values": []
+        },
+        {
+          "name": "itemsplitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Itemsplit.",
+          "sample_values": []
+        },
+        {
+          "name": "itemname",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Itemname.",
+          "sample_values": []
+        },
+        {
+          "name": "amount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Amount.",
+          "sample_values": []
+        },
+        {
+          "name": "saleschannel",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Saleschannel.",
+          "sample_values": []
+        },
+        {
+          "name": "marketsegment",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Marketsegment.",
+          "sample_values": []
+        },
+        {
+          "name": "accounttype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "accountsubtype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountsubtype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuetype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuetype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuerecognitiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuerecognitiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenueactivitytype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenueactivitytype.",
+          "sample_values": []
+        },
+        {
+          "name": "transactiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Transactiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "artype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Artype.",
+          "sample_values": []
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Current state or status code for .",
+          "sample_values": []
+        },
+        {
+          "name": "extractbatchid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Extractbatch.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingperiod",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingperiod.",
+          "sample_values": []
+        },
+        {
+          "name": "modifieddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Modifieddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "modifiedstatusdate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Modifiedstatusdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingcode.",
+          "sample_values": []
+        },
+        {
+          "name": "offsetaccountingcode",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Offsetaccountingcode.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "source_column": "accountid",
+          "target_schema": "core_engine",
+          "target_table": "account",
+          "target_column": "id"
+        },
+        {
+          "source_column": "accountsubtype",
+          "target_schema": "core_enums",
+          "target_table": "account_sub_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "accounttype",
+          "target_schema": "core_enums",
+          "target_table": "account_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "artype",
+          "target_schema": "core_enums",
+          "target_table": "arops_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "billunitid",
+          "target_schema": "core_engine",
+          "target_table": "bill_unit",
+          "target_column": "id"
+        },
+        {
+          "source_column": "marketsegment",
+          "target_schema": "core_enums",
+          "target_table": "market_segment",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenueactivitytype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_activity_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuerecognitiontype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_recognition_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuetype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "saleschannel",
+          "target_schema": "core_enums",
+          "target_table": "sales_channel",
+          "target_column": "name"
+        },
+        {
+          "source_column": "status",
+          "target_schema": "core_enums",
+          "target_table": "revenue_journal_status",
+          "target_column": "name"
+        },
+        {
+          "source_column": "transactiontype",
+          "target_schema": "core_enums",
+          "target_table": "transaction_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.revenue_journal": {
+      "schema_name": "core_revenue",
+      "table_name": "revenue_journal",
+      "description": "Financial ledger and revenue recognition table tracking Revenue Journal.",
+      "columns": [
+        {
+          "name": "uuid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Uu.",
+          "sample_values": []
+        },
+        {
+          "name": "id",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for .",
+          "sample_values": []
+        },
+        {
+          "name": "referenceid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Reference.",
+          "sample_values": []
+        },
+        {
+          "name": "createddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Createddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuestartdate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Revenuestartdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "revenueenddate",
+          "data_type": "DATE",
+          "nullable": false,
+          "description": "Timestamp recording when Revenueenddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "sellingcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Sellingcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "legalentity",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Legalentity.",
+          "sample_values": []
+        },
+        {
+          "name": "setofbooks",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Setofbooks.",
+          "sample_values": []
+        },
+        {
+          "name": "productcompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Productcompany.",
+          "sample_values": []
+        },
+        {
+          "name": "productline",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Productline.",
+          "sample_values": []
+        },
+        {
+          "name": "glaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Glaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "glsubaccount",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Glsubaccount.",
+          "sample_values": []
+        },
+        {
+          "name": "costcenter",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Costcenter.",
+          "sample_values": []
+        },
+        {
+          "name": "intercompany",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Intercompany.",
+          "sample_values": []
+        },
+        {
+          "name": "gloffset",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Gloffset.",
+          "sample_values": []
+        },
+        {
+          "name": "country",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Country.",
+          "sample_values": []
+        },
+        {
+          "name": "currency",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Currency.",
+          "sample_values": []
+        },
+        {
+          "name": "accountid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Account.",
+          "sample_values": []
+        },
+        {
+          "name": "billunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Billunit.",
+          "sample_values": []
+        },
+        {
+          "name": "billed",
+          "data_type": "BOOLEAN",
+          "nullable": false,
+          "description": "Attribute storing Billed.",
+          "sample_values": []
+        },
+        {
+          "name": "transactionunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Transactionunit.",
+          "sample_values": []
+        },
+        {
+          "name": "aropsunitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Aropsunit.",
+          "sample_values": []
+        },
+        {
+          "name": "itemid",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Foreign key or reference identifier for Item.",
+          "sample_values": []
+        },
+        {
+          "name": "itemsplitid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Itemsplit.",
+          "sample_values": []
+        },
+        {
+          "name": "itemname",
+          "data_type": "VARCHAR(255)",
+          "nullable": false,
+          "description": "Attribute storing Itemname.",
+          "sample_values": []
+        },
+        {
+          "name": "amount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Amount.",
+          "sample_values": []
+        },
+        {
+          "name": "amountrecognized",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": false,
+          "description": "Quantitative numeric value representing Amountrecognized.",
+          "sample_values": []
+        },
+        {
+          "name": "saleschannel",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Saleschannel.",
+          "sample_values": []
+        },
+        {
+          "name": "marketsegment",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Marketsegment.",
+          "sample_values": []
+        },
+        {
+          "name": "accounttype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accounttype.",
+          "sample_values": []
+        },
+        {
+          "name": "accountsubtype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountsubtype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuetype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuetype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenuerecognitiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenuerecognitiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "revenueactivitytype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Revenueactivitytype.",
+          "sample_values": []
+        },
+        {
+          "name": "transactiontype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Transactiontype.",
+          "sample_values": []
+        },
+        {
+          "name": "artype",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Attribute storing Artype.",
+          "sample_values": []
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Current state or status code for .",
+          "sample_values": []
+        },
+        {
+          "name": "extractbatchid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Extractbatch.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingperiod",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingperiod.",
+          "sample_values": []
+        },
+        {
+          "name": "modifieddate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Modifieddate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "modifiedstatusdate",
+          "data_type": "DATE",
+          "nullable": true,
+          "description": "Timestamp recording when Modifiedstatusdate occurred.",
+          "sample_values": []
+        },
+        {
+          "name": "referencebatchid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Referencebatch.",
+          "sample_values": []
+        },
+        {
+          "name": "sourcecurrency",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Sourcecurrency.",
+          "sample_values": []
+        },
+        {
+          "name": "sourceamount",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Sourceamount.",
+          "sample_values": []
+        },
+        {
+          "name": "exchangerate",
+          "data_type": "NUMERIC(15, 6)",
+          "nullable": true,
+          "description": "Attribute storing Exchangerate.",
+          "sample_values": []
+        },
+        {
+          "name": "accountingcode",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Accountingcode.",
+          "sample_values": []
+        },
+        {
+          "name": "offsetaccountingcode",
+          "data_type": "VARCHAR(100)",
+          "nullable": true,
+          "description": "Quantitative numeric value representing Offsetaccountingcode.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "source_column": "accountid",
+          "target_schema": "core_engine",
+          "target_table": "account",
+          "target_column": "id"
+        },
+        {
+          "source_column": "accountsubtype",
+          "target_schema": "core_enums",
+          "target_table": "account_sub_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "accounttype",
+          "target_schema": "core_enums",
+          "target_table": "account_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "artype",
+          "target_schema": "core_enums",
+          "target_table": "arops_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "billunitid",
+          "target_schema": "core_engine",
+          "target_table": "bill_unit",
+          "target_column": "id"
+        },
+        {
+          "source_column": "marketsegment",
+          "target_schema": "core_enums",
+          "target_table": "market_segment",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenueactivitytype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_activity_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuerecognitiontype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_recognition_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "revenuetype",
+          "target_schema": "core_enums",
+          "target_table": "revenue_type",
+          "target_column": "name"
+        },
+        {
+          "source_column": "saleschannel",
+          "target_schema": "core_enums",
+          "target_table": "sales_channel",
+          "target_column": "name"
+        },
+        {
+          "source_column": "status",
+          "target_schema": "core_enums",
+          "target_table": "revenue_journal_status",
+          "target_column": "name"
+        },
+        {
+          "source_column": "transactiontype",
+          "target_schema": "core_enums",
+          "target_table": "transaction_type",
+          "target_column": "name"
+        }
+      ],
+      "row_count": null
+    },
+    "core_revenue.shm_historic_pnl_data": {
+      "schema_name": "core_revenue",
+      "table_name": "shm_historic_pnl_data",
+      "description": "Financial ledger and revenue recognition table tracking Shm Historic Pnl Data.",
+      "columns": [
+        {
+          "name": "employeeid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Employee.",
+          "sample_values": []
+        },
+        {
+          "name": "employeename",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Employeename.",
+          "sample_values": []
+        },
+        {
+          "name": "status",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Current state or status code for .",
+          "sample_values": []
+        },
+        {
+          "name": "jobtitle",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Jobtitle.",
+          "sample_values": []
+        },
+        {
+          "name": "clientid",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Foreign key or reference identifier for Client.",
+          "sample_values": []
+        },
+        {
+          "name": "clientname",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Clientname.",
+          "sample_values": []
+        },
+        {
+          "name": "clientjobtitle",
+          "data_type": "VARCHAR(255)",
+          "nullable": true,
+          "description": "Attribute storing Clientjobtitle.",
+          "sample_values": []
+        },
+        {
+          "name": "monthonegrosssal",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthonegrosssal.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtwogrosssal",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtwogrosssal.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreegrosssal",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreegrosssal.",
+          "sample_values": []
+        },
+        {
+          "name": "totalgrosssal",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Totalgrosssal.",
+          "sample_values": []
+        },
+        {
+          "name": "monthoneactualcost",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthoneactualcost.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtwoactualcost",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtwoactualcost.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreeactualcost",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreeactualcost.",
+          "sample_values": []
+        },
+        {
+          "name": "totalactualcost",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Totalactualcost.",
+          "sample_values": []
+        },
+        {
+          "name": "monthonerevenueusd",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthonerevenueusd.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtworevenueusd",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtworevenueusd.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreerevenueusd",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreerevenueusd.",
+          "sample_values": []
+        },
+        {
+          "name": "totalrevenueusd",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Totalrevenueusd.",
+          "sample_values": []
+        },
+        {
+          "name": "monthonerevenuemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthonerevenuemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtworevenuemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtworevenuemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreerevenuemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreerevenuemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "totalrevenuemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Totalrevenuemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "monthoneactualincomemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthoneactualincomemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtwoactualincomemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtwoactualincomemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreeactualincomemxn",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreeactualincomemxn.",
+          "sample_values": []
+        },
+        {
+          "name": "totalactualincome",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Totalactualincome.",
+          "sample_values": []
+        },
+        {
+          "name": "monthonesalarytobilling",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthonesalarytobilling.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtwosalarytobilling",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monthtwosalarytobilling.",
+          "sample_values": []
+        },
+        {
+          "name": "monththreesalarytobilling",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Monththreesalarytobilling.",
+          "sample_values": []
+        },
+        {
+          "name": "averagesalarytobilling",
+          "data_type": "NUMERIC",
+          "nullable": true,
+          "description": "Attribute storing Averagesalarytobilling.",
+          "sample_values": []
+        },
+        {
+          "name": "monthone",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Attribute storing Monthone.",
+          "sample_values": []
+        },
+        {
+          "name": "monthtwo",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Attribute storing Monthtwo.",
+          "sample_values": []
+        },
+        {
+          "name": "monththree",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Attribute storing Monththree.",
+          "sample_values": []
+        },
+        {
+          "name": "quarter",
+          "data_type": "VARCHAR(5)",
+          "nullable": true,
+          "description": "Attribute storing Quarter.",
+          "sample_values": []
+        },
+        {
+          "name": "year",
+          "data_type": "VARCHAR(10)",
+          "nullable": true,
+          "description": "Attribute storing Year.",
+          "sample_values": []
+        }
+      ],
+      "primary_key": [],
+      "foreign_keys": [],
+      "row_count": null
     }
-  }
+  },
+  "version_hash": "43f776aef26cdf8f91a760b9483311754c04c35765d3313477fba5cba3d679e3",
+  "last_synced_at": "2026-07-30T03:47:03.017268+00:00"
 }
